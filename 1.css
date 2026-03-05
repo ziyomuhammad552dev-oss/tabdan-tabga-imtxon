@@ -39,27 +39,27 @@ body {
 	margin-bottom: 56px;
 }
 
-.header__btns-link1 {
+.header__btns-link {
+	cursor: pointer;
+	border: none;
 	background-color: #f0eeee;
 	color: #191919;
 	padding: 17px 30px 17px 25px;
 }
 
-.header__btns-link2 {
+.header__btns-link.active {
 	background-color: #f05a26;
 	color: #ffffff;
 	padding: 17px 30px 17px 25px;
 }
 
-.header__btns-link3 {
-	background-color: #f0eeee;
-	color: #191919;
-	padding: 17px 30px 17px 25px;
+.header__infos {
+	display: none;
+	gap: 20px;
 }
 
-.header__infos {
+.header__infos.active {
 	display: flex;
-	gap: 20px;
 }
 
 .header__infos-div {
